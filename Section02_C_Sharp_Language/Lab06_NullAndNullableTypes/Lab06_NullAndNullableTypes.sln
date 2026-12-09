@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37906.3 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TranscriptNullOperators", "TranscriptNullOperators\TranscriptNullOperators.csproj", "{89DB10C6-F46A-482A-93C9-A7B0157EB6A3}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{89DB10C6-F46A-482A-93C9-A7B0157EB6A3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{89DB10C6-F46A-482A-93C9-A7B0157EB6A3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{89DB10C6-F46A-482A-93C9-A7B0157EB6A3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{89DB10C6-F46A-482A-93C9-A7B0157EB6A3}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {17A78C8E-F530-430F-92C7-011D1B5C778A}
+	EndGlobalSection
+EndGlobal

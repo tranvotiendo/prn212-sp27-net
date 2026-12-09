@@ -4,7 +4,9 @@
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("=== CLASS, OBJECT & 'IN' REFERENCE ===\n");
+            Console.WriteLine("=================================================================");
+            Console.WriteLine(" LAB 04: CLASS, OBJECT ARCHITECTURE & 'IN' REFERENCE");
+            Console.WriteLine("=================================================================\n");
 
             CreateEmployeeObject();
         }
@@ -15,12 +17,18 @@
         /// </summary>
         static void CreateEmployeeObject()
         {
-            // Instantiate a new object in heap memory and bind it to reference variable 'emp'
+            // 1. Instantiate a new object in heap memory and bind it to reference variable 'emp'
+            Console.WriteLine("[1. Heap Instantiation]");
             Employee emp = new Employee("EMP-001", "Tran Vo Tien Do", 2006, 1850.00);
+            Console.Write("   -> ");
             emp.ShowProfile();
 
-            // Challenge verification: Passing an object with the 'in' modifier
+            Console.WriteLine();
+
+            // 2. Challenge verification: Passing an object with the 'in' modifier
+            Console.WriteLine("[2. 'in' Reference Modifier]");
             ProcessEmployeeWithInModifier(in emp);
+            Console.Write("   -> ");
             emp.ShowProfile();
         }
 

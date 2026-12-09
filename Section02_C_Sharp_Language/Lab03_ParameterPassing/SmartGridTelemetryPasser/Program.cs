@@ -12,7 +12,9 @@
 
         static void Main(string[] args)
         {
-            Console.WriteLine("=== LESSON 6: SMART GRID TELEMETRY & PARAMETER PASSING ===\n");
+            Console.WriteLine("=================================================================");
+            Console.WriteLine(" LAB 03: SMART GRID TELEMETRY & PARAMETER PASSING");
+            Console.WriteLine("=================================================================\n");
 
             // 1. Pass by Value: Simulates calibration offset without altering the live sensor baseline
             int baselineTempCelsius = 25;
