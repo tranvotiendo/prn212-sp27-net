@@ -1,4 +1,4 @@
-﻿namespace NullableEmployee
+﻿namespace EmployeeProfile
 {
     internal class Program
     {

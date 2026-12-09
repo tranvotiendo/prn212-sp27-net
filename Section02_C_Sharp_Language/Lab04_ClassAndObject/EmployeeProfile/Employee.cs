@@ -4,7 +4,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace NullableEmployee
+namespace EmployeeProfile
 {
     /// <summary>
     /// Represents a corporate employee record.
