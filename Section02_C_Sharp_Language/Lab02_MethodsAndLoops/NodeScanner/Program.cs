@@ -1,4 +1,4 @@
-﻿namespace ApiMetricsAnalyzer
+﻿namespace NodeScanner
 {
     internal class Program
     {
@@ -23,53 +23,48 @@
 
         static void Main(string[] args)
         {
-            Console.WriteLine("=================================================================");
-            Console.WriteLine(" LAB 02: METHODS, LOOP ACCUMULATORS & EXPECTED VALUE VERIFICATION");
-            Console.WriteLine("=================================================================\n");
+            Console.WriteLine("  LAB 02  METHODS, LOOPS & EXPECTED VALUE");
+            Console.WriteLine("  ────────────────────────────────────────────────────────────────");
 
             // Display active test configuration and auto-calculated expected values
             PrintTestConfiguration();
 
             Console.WriteLine();
+            Console.WriteLine("  TEST RESULT");
 
             // 1. Print all batch IDs from 1 to MaxBatchCount
             PrintBatchSequence(MaxBatchCount);
 
-            Console.WriteLine();
-
             // 2. Print only even-numbered worker nodes from 1 to TotalWorkerNodes
             PrintEvenWorkerNodes(TotalWorkerNodes);
-
-            Console.WriteLine();
 
             // 3. Calculate and validate total payload units across sequential batches
             CalculateTotalSequentialPayload(SequentialBatchLimit, ExpectedSequentialPayload);
 
-            Console.WriteLine();
-
             // 4. Return and validate sum of latency penalties for even-indexed retries
             int actualPenalty = SumEvenRetryPenalties(MaxRetryAttempts);
+            string status = ExpectedEvenRetryPenalty == actualPenalty ? "✓ Passed" : "✗ Failed";
 
-            Console.WriteLine($"[4. Unit Check] Expected: {ExpectedEvenRetryPenalty}ms | Actual: {actualPenalty}ms | Passed: {ExpectedEvenRetryPenalty == actualPenalty}");
+            Console.WriteLine($"  {"Unit check",-18} {$"{actualPenalty} ms",-17} Expected: {ExpectedEvenRetryPenalty} ms  {status}");
         }
 
         // Helper: Displays all active test inputs and auto-calculated expected benchmarks
         static void PrintTestConfiguration()
         {
-            Console.WriteLine("[Config] Active Test Configuration:");
-            Console.WriteLine($"   - MaxBatchCount        : {MaxBatchCount}");
-            Console.WriteLine($"   - TotalWorkerNodes     : {TotalWorkerNodes}");
-            Console.WriteLine($"   - SequentialBatchLimit : {SequentialBatchLimit}");
-            Console.WriteLine($"   - MaxRetryAttempts     : {MaxRetryAttempts}");
+            Console.WriteLine("  ACTIVE TEST CONFIGURATION");
+            Console.WriteLine($"  {"Max batches",-18} {MaxBatchCount}");
+            Console.WriteLine($"  {"Worker nodes",-18} {TotalWorkerNodes}");
+            Console.WriteLine($"  {"Sequential limit",-18} {SequentialBatchLimit}");
+            Console.WriteLine($"  {"Retry attempts",-18} {MaxRetryAttempts}");
         }
 
         // 1. Sequential batch ID output
-        // - Domain meaning: Displays sequential IDs of data batches processed from 1 to maxBatch.
+        // - Domain meaning: Displays sequential IDs of NexusCloud processing batches from 1 to maxBatch.
         // - Technical concept: Void method using a basic 'for' loop and Console.Write() for inline horizontal formatting,
         //   followed by an empty Console.WriteLine() to cleanly break the line after the loop ends.
         static void PrintBatchSequence(int maxBatch)
         {
-            Console.Write($"[1. Batch Sequence] Batch IDs (1..{maxBatch}): ");
+            Console.Write($"  {"Batch IDs",-18} ");
             for (int i = 1; i <= maxBatch; i++)
             {
                 Console.Write($"{i} ");
@@ -79,12 +74,12 @@
         }
 
         // 2. Even-numbered worker node filtering
-        // - Domain meaning: Filters worker nodes with even IDs across a cluster (e.g., for load balancing or rolling maintenance).
+        // - Domain meaning: Filters worker nodes with even IDs across a NexusCloud cluster (e.g., for rolling maintenance).
         // - Technical concept: Combines a 'for' loop with a modulo condition (i % 2 == 0) to filter items dynamically
         //   rather than hardcoding step increments (i += 2).
         static void PrintEvenWorkerNodes(int totalNodes)
         {
-            Console.Write($"[2. Even Nodes]     Worker Nodes (1..{totalNodes}): ");
+            Console.Write($"  {"Even worker nodes",-18} ");
             for (int i = 1; i <= totalNodes; i++)
             {
                 if (i % 2 == 0)
@@ -96,7 +91,7 @@
         }
 
         // 3. Sequential payload accumulation and validation
-        // - Domain meaning: Computes cumulative payload units across sequential batches (increasing by 1 unit per batch).
+        // - Domain meaning: Computes cumulative payload units across sequential server batches (increasing by 1 unit per batch).
         // - Technical concept: Demonstrates the accumulator pattern (actualTotal += i) and basic Unit Testing mindset
         //   by comparing Expected Value against Actual Value to catch off-by-one bugs.
         static void CalculateTotalSequentialPayload(int batchCount, int expectedTotal)
@@ -108,7 +103,8 @@
                 actualTotal += i;
             }
 
-            Console.WriteLine($"[3. Payload Sum]    Total Sequential Payload (1..{batchCount}): {actualTotal} units (Matches Expected: {actualTotal == expectedTotal})");
+            string status = actualTotal == expectedTotal ? "✓ Match" : "✗ Mismatch";
+            Console.WriteLine($"  {"Payload sum",-18} {$"{actualTotal:N0} units",-17} Expected: {expectedTotal:N0}  {status}");
         }
 
         // 4. Value-returning method for even-indexed retry penalties

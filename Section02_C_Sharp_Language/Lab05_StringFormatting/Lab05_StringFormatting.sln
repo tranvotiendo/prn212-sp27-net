@@ -3,7 +3,7 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.14.37906.3 d17.14
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SystemNotifier", "SystemNotifier\SystemNotifier.csproj", "{3B7F6DCD-0855-4D49-9A06-ADFD2CC0FBEB}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DeployLogger", "DeployLogger\DeployLogger.csproj", "{3B7F6DCD-0855-4D49-9A06-ADFD2CC0FBEB}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution

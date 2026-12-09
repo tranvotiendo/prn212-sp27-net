@@ -8,7 +8,7 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\TaxCalculator\TaxCalculator.csproj" />
+    <ProjectReference Include="..\CloudBilling\CloudBilling.csproj" />
   </ItemGroup>
 
 </Project>

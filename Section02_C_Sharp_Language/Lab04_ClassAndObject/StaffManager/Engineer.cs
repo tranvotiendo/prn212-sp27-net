@@ -1,37 +1,31 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
-
-namespace EmployeeProfile
+namespace StaffManager
 {
     /// <summary>
-    /// Represents a corporate employee record.
+    /// Represents a NexusCloud operations engineer record.
     /// Demonstrates standard C# class anatomy: private _camelCase fields, constructor, and methods.
     /// </summary>
-    public class Employee
+    public class Engineer
     {
         // Instance variables (Fields) follow Microsoft C# '_camelCase' naming convention
-        private string _employeeId;
+        private string _engineerId;
         private string _fullName;
-        private int _birthYear;
+        private int _joinYear;
         private double _baseSalary;
 
         /// <summary>
-        /// Initializes a new instance of the <see cref="Employee"/> class.
+        /// Initializes a new instance of the <see cref="Engineer"/> class.
         /// Note: Prefixing fields with '_' eliminates ambiguity with local parameters without needing 'this.'.
         /// </summary>
-        public Employee(string employeeId, string fullName, int birthYear, double baseSalary)
+        public Engineer(string engineerId, string fullName, int joinYear, double baseSalary)
         {
-            _employeeId = employeeId;
+            _engineerId = engineerId;
             _fullName = fullName;
-            _birthYear = birthYear;
+            _joinYear = joinYear;
             _baseSalary = baseSalary;
         }
 
         /// <summary>
-        /// Updates the employee's base salary.
+        /// Updates the engineer's base salary.
         /// </summary>
         public void UpdateBaseSalary(double newSalary)
         {
@@ -39,11 +33,14 @@ namespace EmployeeProfile
         }
 
         /// <summary>
-        /// Displays the employee's profile details to the console.
+        /// Displays the engineer's profile details to the console.
         /// </summary>
         public void ShowProfile()
         {
-            Console.WriteLine($"[Employee] ID: {_employeeId} | Name: {_fullName} | Birth Year: {_birthYear} | Base Salary: ${_baseSalary:N2}");
+            Console.WriteLine($"  {"ID",-18} {_engineerId}");
+            Console.WriteLine($"  {"Name",-18} {_fullName}");
+            Console.WriteLine($"  {"Join year",-18} {_joinYear}");
+            Console.WriteLine($"  {"Base salary",-18} ${_baseSalary:N2}");
         }
     }
 }
