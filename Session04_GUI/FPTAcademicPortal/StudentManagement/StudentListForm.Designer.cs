@@ -34,14 +34,19 @@
             dlgOpenFile = new OpenFileDialog();
             picAvatar = new PictureBox();
             lblFileName = new Label();
+            pnlImage = new Panel();
+            btnLoadData = new Button();
+            dgvStudentList = new DataGridView();
             ((System.ComponentModel.ISupportInitialize)picAvatar).BeginInit();
+            pnlImage.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)dgvStudentList).BeginInit();
             SuspendLayout();
             // 
             // btnLogin
             // 
             btnLogin.Location = new Point(48, 38);
             btnLogin.Name = "btnLogin";
-            btnLogin.Size = new Size(181, 72);
+            btnLogin.Size = new Size(160, 43);
             btnLogin.TabIndex = 0;
             btnLogin.Text = "Login";
             btnLogin.UseVisualStyleBackColor = true;
@@ -59,9 +64,9 @@
             // 
             // btnLogout
             // 
-            btnLogout.Location = new Point(268, 38);
+            btnLogout.Location = new Point(228, 38);
             btnLogout.Name = "btnLogout";
-            btnLogout.Size = new Size(173, 72);
+            btnLogout.Size = new Size(160, 43);
             btnLogout.TabIndex = 2;
             btnLogout.Text = "Logout";
             btnLogout.UseVisualStyleBackColor = true;
@@ -73,10 +78,12 @@
             // 
             // picAvatar
             // 
+            picAvatar.AccessibleRole = AccessibleRole.None;
             picAvatar.BorderStyle = BorderStyle.Fixed3D;
-            picAvatar.Location = new Point(48, 189);
+            picAvatar.Location = new Point(12, 11);
             picAvatar.Name = "picAvatar";
-            picAvatar.Size = new Size(595, 227);
+            picAvatar.Size = new Size(882, 668);
+            picAvatar.SizeMode = PictureBoxSizeMode.AutoSize;
             picAvatar.TabIndex = 3;
             picAvatar.TabStop = false;
             // 
@@ -85,17 +92,46 @@
             lblFileName.AutoSize = true;
             lblFileName.Location = new Point(244, 139);
             lblFileName.Name = "lblFileName";
-            lblFileName.Size = new Size(71, 25);
+            lblFileName.Size = new Size(0, 25);
             lblFileName.TabIndex = 4;
-            lblFileName.Text = "Image: ";
+            // 
+            // pnlImage
+            // 
+            pnlImage.AutoScroll = true;
+            pnlImage.Controls.Add(picAvatar);
+            pnlImage.Location = new Point(51, 208);
+            pnlImage.Name = "pnlImage";
+            pnlImage.Size = new Size(915, 697);
+            pnlImage.TabIndex = 5;
+            // 
+            // btnLoadData
+            // 
+            btnLoadData.Location = new Point(1101, 38);
+            btnLoadData.Name = "btnLoadData";
+            btnLoadData.Size = new Size(160, 43);
+            btnLoadData.TabIndex = 6;
+            btnLoadData.Text = "Load data";
+            btnLoadData.UseVisualStyleBackColor = true;
+            btnLoadData.Click += LoadData;
+            // 
+            // dgvStudentList
+            // 
+            dgvStudentList.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            dgvStudentList.Location = new Point(1101, 208);
+            dgvStudentList.Name = "dgvStudentList";
+            dgvStudentList.RowHeadersWidth = 62;
+            dgvStudentList.Size = new Size(559, 697);
+            dgvStudentList.TabIndex = 7;
             // 
             // StudentListForm
             // 
             AutoScaleDimensions = new SizeF(10F, 25F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(800, 450);
+            ClientSize = new Size(1737, 969);
+            Controls.Add(dgvStudentList);
+            Controls.Add(btnLoadData);
+            Controls.Add(pnlImage);
             Controls.Add(lblFileName);
-            Controls.Add(picAvatar);
             Controls.Add(btnLogout);
             Controls.Add(btnUpload);
             Controls.Add(btnLogin);
@@ -103,6 +139,9 @@
             Text = "(FAP) Student List";
             Load += Student_Load;
             ((System.ComponentModel.ISupportInitialize)picAvatar).EndInit();
+            pnlImage.ResumeLayout(false);
+            pnlImage.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)dgvStudentList).EndInit();
             ResumeLayout(false);
             PerformLayout();
         }
@@ -115,5 +154,8 @@
         private OpenFileDialog dlgOpenFile;
         private PictureBox picAvatar;
         private Label lblFileName;
+        private Panel pnlImage;
+        private Button btnLoadData;
+        private DataGridView dgvStudentList;
     }
 }

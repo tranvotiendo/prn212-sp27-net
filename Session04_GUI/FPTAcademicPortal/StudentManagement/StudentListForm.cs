@@ -27,7 +27,7 @@ namespace StudentManagement
             if (result == DialogResult.OK)
             {
                 //MessageBox.Show("Selected File: " + dlgOpenFile.FileName, "Upload Confirmation");
-                lblFileName.Text += dlgOpenFile.FileName;
+                lblFileName.Text = "Image: " + dlgOpenFile.FileName;
                 picAvatar.Image = new Bitmap(dlgOpenFile.FileName);
             }
         }
@@ -45,6 +45,19 @@ namespace StudentManagement
             {
                 this.Close();
             }
+        }
+
+        private void LoadData(object sender, EventArgs e)
+        {
+            List<Student> students = new List<Student>
+            {
+                new Student { ID = "SE180001", Name = "Nguyen Van An", Address = "Thu Duc City, HCMC" },
+                new Student { ID = "SE180002", Name = "Tran Thi Binh", Address = "District 1, HCMC" },
+                new Student { ID = "SE180003", Name = "Le Hoang Cuong", Address = "Bien Hoa, Dong Nai" },
+                new Student { ID = "SE180004", Name = "Pham Minh Dung", Address = "Tan An, Long An" }
+            };
+
+            dgvStudentList.DataSource = students;
         }
     }
 }
