@@ -35,7 +35,7 @@ namespace StudentManagerV01.Entities
         // Hàm Flex toàn bộ thông tin theo chiều dọc (ShowProfile)
         public void ShowProfile()
         {
-            Console.WriteLine("My profile:______________________");
+            Console.WriteLine(">> My profile -------------------");
             Console.WriteLine("ID: " + _id);
             Console.WriteLine("Name: {0}", _name);
             Console.WriteLine($"Yob: {_yob}");
