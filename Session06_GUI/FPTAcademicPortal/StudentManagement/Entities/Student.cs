@@ -4,7 +4,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace StudentManagement
+namespace StudentManagement.Entities
 {
     public class Student
     {

@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37930.15
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StudentManagement", "StudentManagement\StudentManagement.csproj", "{FB0D5623-B257-43D9-834F-E3A973F05477}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GPACalculator", "GPACalculator\GPACalculator.csproj", "{EEBB0E4A-153B-4F4D-837B-8DEE5EEEEC59}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FB0D5623-B257-43D9-834F-E3A973F05477}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FB0D5623-B257-43D9-834F-E3A973F05477}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FB0D5623-B257-43D9-834F-E3A973F05477}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FB0D5623-B257-43D9-834F-E3A973F05477}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EEBB0E4A-153B-4F4D-837B-8DEE5EEEEC59}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EEBB0E4A-153B-4F4D-837B-8DEE5EEEEC59}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EEBB0E4A-153B-4F4D-837B-8DEE5EEEEC59}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EEBB0E4A-153B-4F4D-837B-8DEE5EEEEC59}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F96F72C3-5764-4D08-B51B-AC81DCF03FCC}
+	EndGlobalSection
+EndGlobal

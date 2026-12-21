@@ -1,5 +1,13 @@
+﻿using GPACalculator;
+using StudentManagement.Entities;
+
 namespace StudentManagement
 {
+    //Class StudentList chính là class extends (kế thừa)
+    //class gốc mà Windows cung cấp để render ra cửa sổ tương tác
+
+    //Form là class parent, class gốc có khả năng render một cửa số để
+    //cung cấp giao diện tương tác với User
     public partial class StudentListForm : Form
     {
         public StudentListForm()
@@ -59,5 +67,30 @@ namespace StudentManagement
 
             dgvStudentList.DataSource = students;
         }
+
+        private void btnUploadImg_Click(object sender, EventArgs e)
+        {
+            // Bước 1: Đưa ảnh vào RAM
+            Image img = Image.FromFile("avt.jpg");
+            //Đường dẫn ảnh dùng dấu \ với Windows
+            //Mà \ là ký tự đặt biệt, nên cần phải \\
+
+            // Bước 2: Show ảnh ra GUI
+            picAvatar.Image = img;
+
+        }
+
+        private void CalculateGPA(object sender, EventArgs e)
+        {
+            double tc1 = double.Parse(txtPRJ301.Text);
+            double tc2 = double.Parse(txtJPD123.Text);
+
+            double result = GPA.Calculate(tc1, tc2);
+
+            lblGrade.Text = "Your grade: " + result;
+
+        }
+
+    
     }
 }

@@ -37,6 +37,13 @@
             pnlImage = new Panel();
             btnLoadData = new Button();
             dgvStudentList = new DataGridView();
+            btnUploadImg = new Button();
+            btnCalculate = new Button();
+            lblSubject1 = new Label();
+            lblSubject2 = new Label();
+            txtPRJ301 = new TextBox();
+            txtJPD123 = new TextBox();
+            lblGrade = new Label();
             ((System.ComponentModel.ISupportInitialize)picAvatar).BeginInit();
             pnlImage.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)dgvStudentList).BeginInit();
@@ -120,14 +127,83 @@
             dgvStudentList.Location = new Point(1101, 208);
             dgvStudentList.Name = "dgvStudentList";
             dgvStudentList.RowHeadersWidth = 62;
-            dgvStudentList.Size = new Size(559, 697);
+            dgvStudentList.Size = new Size(559, 239);
             dgvStudentList.TabIndex = 7;
+            // 
+            // btnUploadImg
+            // 
+            btnUploadImg.Location = new Point(228, 130);
+            btnUploadImg.Name = "btnUploadImg";
+            btnUploadImg.Size = new Size(160, 42);
+            btnUploadImg.TabIndex = 8;
+            btnUploadImg.Text = "Show Image";
+            btnUploadImg.UseVisualStyleBackColor = true;
+            btnUploadImg.Click += btnUploadImg_Click;
+            // 
+            // btnCalculate
+            // 
+            btnCalculate.Location = new Point(1304, 680);
+            btnCalculate.Name = "btnCalculate";
+            btnCalculate.Size = new Size(160, 43);
+            btnCalculate.TabIndex = 2;
+            btnCalculate.Text = "Calculate";
+            btnCalculate.UseVisualStyleBackColor = true;
+            btnCalculate.Click += CalculateGPA;
+            // 
+            // lblSubject1
+            // 
+            lblSubject1.AutoSize = true;
+            lblSubject1.Location = new Point(1108, 525);
+            lblSubject1.Name = "lblSubject1";
+            lblSubject1.Size = new Size(171, 25);
+            lblSubject1.TabIndex = 10;
+            lblSubject1.Text = "Enter PRJ301 Grade:";
+            // 
+            // lblSubject2
+            // 
+            lblSubject2.AutoSize = true;
+            lblSubject2.Location = new Point(1108, 599);
+            lblSubject2.Name = "lblSubject2";
+            lblSubject2.Size = new Size(172, 25);
+            lblSubject2.TabIndex = 11;
+            lblSubject2.Text = "Enter JPD123 Grade:";
+            // 
+            // txtPRJ301
+            // 
+            txtPRJ301.Location = new Point(1304, 522);
+            txtPRJ301.Name = "txtPRJ301";
+            txtPRJ301.Size = new Size(150, 31);
+            txtPRJ301.TabIndex = 0;
+            // 
+            // txtJPD123
+            // 
+            txtJPD123.Location = new Point(1304, 599);
+            txtJPD123.Name = "txtJPD123";
+            txtJPD123.Size = new Size(150, 31);
+            txtJPD123.TabIndex = 1;
+            // 
+            // lblGrade
+            // 
+            lblGrade.AutoSize = true;
+            lblGrade.BackColor = SystemColors.ActiveCaption;
+            lblGrade.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            lblGrade.Location = new Point(1125, 762);
+            lblGrade.Name = "lblGrade";
+            lblGrade.Size = new Size(0, 25);
+            lblGrade.TabIndex = 14;
             // 
             // StudentListForm
             // 
             AutoScaleDimensions = new SizeF(10F, 25F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(1737, 969);
+            Controls.Add(lblGrade);
+            Controls.Add(txtJPD123);
+            Controls.Add(txtPRJ301);
+            Controls.Add(lblSubject2);
+            Controls.Add(lblSubject1);
+            Controls.Add(btnCalculate);
+            Controls.Add(btnUploadImg);
             Controls.Add(dgvStudentList);
             Controls.Add(btnLoadData);
             Controls.Add(pnlImage);
@@ -157,5 +233,12 @@
         private Panel pnlImage;
         private Button btnLoadData;
         private DataGridView dgvStudentList;
+        private Button btnUploadImg;
+        private Button btnCalculate;
+        private Label lblSubject1;
+        private Label lblSubject2;
+        private TextBox txtPRJ301;
+        private TextBox txtJPD123;
+        private Label lblGrade;
     }
 }
