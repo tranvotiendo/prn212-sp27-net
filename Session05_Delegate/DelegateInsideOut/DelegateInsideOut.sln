@@ -3,11 +3,11 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.8.34511.84
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "DelegateIntroduction", "DelegateIntro\DelegateIntroduction.csproj", "{50CF122E-3C5C-49B0-91B0-AE3732455512}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "DelegateIntroduction", "DelegateIntroduction\DelegateIntroduction.csproj", "{50CF122E-3C5C-49B0-91B0-AE3732455512}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AnonymousFunctions", "AnonymousFunc\AnonymousFunctions.csproj", "{013929AB-A838-4064-9C2D-F71CF9D06F27}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AnonymousFunctions", "AnonymousFunctions\AnonymousFunctions.csproj", "{013929AB-A838-4064-9C2D-F71CF9D06F27}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LambdaExpressions", "LambdaExpression\LambdaExpressions.csproj", "{4007D504-9E76-4CE3-8F9E-8E3D4A41F90E}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LambdaExpressions", "LambdaExpressions\LambdaExpressions.csproj", "{4007D504-9E76-4CE3-8F9E-8E3D4A41F90E}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
