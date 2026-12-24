@@ -92,7 +92,7 @@ namespace Services
             {
                 AssetCode = "PH-002",
                 DeviceName = "SAMSUNG-MANAGER-01",
-                IpAddress = null,
+                IpAddress = "192.168.1.5",
                 DeviceTypeId = 4,
                 Status = "Available",
                 Location = "Management Office"

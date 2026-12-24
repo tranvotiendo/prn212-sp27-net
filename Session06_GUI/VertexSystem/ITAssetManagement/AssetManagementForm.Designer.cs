@@ -141,12 +141,12 @@
             // 
             cboStatus.DropDownStyle = ComboBoxStyle.DropDownList;
             cboStatus.FormattingEnabled = true;
+            cboStatus.Items.AddRange(new object[] { "In Use", "Available", "Maintenance", "Broken" });
             cboStatus.Location = new Point(544, 115);
             cboStatus.Margin = new Padding(4);
             cboStatus.Name = "cboStatus";
             cboStatus.Size = new Size(224, 33);
             cboStatus.TabIndex = 10;
-            cboStatus.Items.AddRange(new object[] { "In Use", "Available", "Maintenance", "Broken" });
             // 
             // lblLocation
             // 
@@ -246,6 +246,7 @@
             btnSearch.TabIndex = 20;
             btnSearch.Text = "Search";
             btnSearch.UseVisualStyleBackColor = true;
+            btnSearch.Click += btnSearch_Click;
             // 
             // dgvAssets
             // 

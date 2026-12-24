@@ -53,7 +53,7 @@ namespace ITAssetManagement
                     MessageBoxIcon.Exclamation
                 );
             }
-           
+
         }
 
         private void dgvAssets_SelectionChanged(object sender, EventArgs e)
@@ -67,6 +67,16 @@ namespace ITAssetManagement
             {
                 _selected = null;
             }
+        }
+
+        private void btnSearch_Click(object sender, EventArgs e)
+        {
+            //Lấy chuỗi trong txtSearch 
+
+            var assets = new AssetService().GetAll().ToList();
+            dgvAssets.DataSource = null;
+            dgvAssets.DataSource = assets.Where(x => x.DeviceName.ToLower().Contains(txtSearch.Text.ToLower()) || x.IpAddress.ToLower().Contains(txtSearch.Text.ToLower())).ToList();
+
         }
     }
 }
