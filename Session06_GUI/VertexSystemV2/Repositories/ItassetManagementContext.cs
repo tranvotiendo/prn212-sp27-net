@@ -29,9 +29,9 @@ public partial class ItassetManagementContext : DbContext
             .AddJsonFile("appsettings.json", true, true)
             .Build();
 
-        return config.GetConnectionString("ConnectionStrings.DBDefault")
+        return config.GetConnectionString("DBDefault")
             ?? throw new InvalidOperationException(
-                "Connection string DefaultConnectionStringDB not found."
+                "Connection string DBDefault not found."
             );
     }
 
